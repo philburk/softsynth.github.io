@@ -1,4 +1,5 @@
 examples/basic_sequence.json
+examples/cello_note_dur.json
 examples/delayGrains.json
 examples/drum_rhythm.json
 examples/etude_001.json
@@ -15,9 +16,11 @@ examples/matchNoteOn4.json
 examples/midiIn.json
 examples/midiOut.json
 examples/midi_branch.json
+examples/mixer4x2.json
 examples/mod8_knobs.json
 examples/patch.json
 examples/pianoRoll.json
+examples/play_instruments.json
 examples/poly_delay.json
 examples/poly_patch.json
 examples/polyrhythm.json
@@ -54,9 +57,9 @@ instruments/sawBasic.json
 instruments/sawLowPass.json
 instruments/sawTremolo.json
 instruments/twoOpFM.json
+leland_metadata.json
 sounds/chuff.json
 sounds/drumFM.json
-tuna_sandwich.json
 tutorials/01_tour/01_sawtooth_modulation.json
 tutorials/01_tour/02_envelope_editor.json
 tutorials/02_editing/01_connections.json
@@ -107,3 +110,5 @@ tutorials/09_timeline/01_trigger_track.json
 tutorials/09_timeline/02_message_track.json
 tutorials/09_timeline/03_patch_track.json
 tutorials/09_timeline/04_midi_track.json
+tutorials/10_notation/01_add_notes.json
+tutorials/10_notation/02_edit_notes.json
