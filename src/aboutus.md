@@ -3,7 +3,7 @@ layout: base.njk
 title: "SoftSynth - music and computers"
 ---
 
-# About Us
+# About Phil Burk
 
 This site is run by Phil Burk, a music and audio software developer. Developer of Android Oboe/AAudio, JSyn, pForth, HMSL, WebDrum. Contributor to MIDI 2.0. Co-founder of PortAudio.
 
@@ -11,4 +11,4 @@ This site is run by Phil Burk, a music and audio software developer. Developer o
 
 [Phil Burk on LinkedIn](https://www.linkedin.com/in/phil-burk-065102).
 
-[More info...](/philburk/)
+[More info...](/philburk.html/)

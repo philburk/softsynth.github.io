@@ -1,6 +1,11 @@
 ---
 layout: base.njk
 title: "CSyn - Cross-Platform Audio Engine for 'C'"
+eleventyNavigation:
+  key: "/csyn/index.md"
+  title: "CSyn"
+  order: 4
+  parent: "/more.md"
 ---
 
 # CSyn - Cross-Platform Audio Engine for 'C'

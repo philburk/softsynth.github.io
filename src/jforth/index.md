@@ -1,9 +1,14 @@
 ---
 layout: base.njk
 title: "JForth from Delta Research"
+eleventyNavigation:
+  key: "/jforth/index.md"
+  title: "JForth"
+  order: 2
+  parent: "/more.md"
 ---
 
-<center>&lt;h1&gt;&lt;font color="#000000"&gt;-&lt;= JForth 3.1 =&gt;-<br>by Delta Research&lt;/font&gt;&lt;/h1&gt;</center>
+# JForth 3.1, by Delta Research
 
 JForth is a subroutine threaded Forth for the Amiga Computer. It was written by Mike Haas, Phil Burk, Brian Donovan and Jim King. It features:
 

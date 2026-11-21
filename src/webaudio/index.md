@@ -1,6 +1,11 @@
 ---
 layout: base.njk
 title: "WebAudio Experiments"
+eleventyNavigation:
+  key: "/webaudio/index.md"
+  title: "WebAudio_Expt"
+  order: 3
+  parent: "/more.md"
 ---
 
 ## Web Audio Examples

@@ -1,6 +1,11 @@
 ---
 layout: base.njk
 title: "HMSL the Hierarchical Music Specification Language"
+eleventyNavigation:
+  key: "/hmsl/index.md"
+  title: "HMSL"
+  order: 1
+  parent: "/more.md"
 ---
 
 # HMSL - Hierarchical Music Specification Language
