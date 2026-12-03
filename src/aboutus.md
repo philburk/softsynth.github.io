@@ -11,4 +11,6 @@ This site is run by Phil Burk, a music and audio software developer. Developer o
 
 [Phil Burk on LinkedIn](https://www.linkedin.com/in/phil-burk-065102).
 
+[YouTube videos](https://www.youtube.com/@PhilBurk/videos)
+
 [More info...](/philburk.html/)
