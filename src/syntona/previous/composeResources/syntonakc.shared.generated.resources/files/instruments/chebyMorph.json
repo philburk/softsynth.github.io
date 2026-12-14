@@ -1,10 +1,10 @@
 {
-  "version": "0.7.15 beta",
-  "versionCode": 458767,
+  "version": "0.8.3 beta",
+  "versionCode": 524291,
   "type": "core.polyPatch",
   "maxVoices": 8,
-  "windowX": 276.7119140625,
-  "windowY": 422.5386962890625,
+  "windowX": 220.8369140625,
+  "windowY": 398.5386962890625,
   "windowWidth": 1073.9970703125,
   "windowHeight": 582.3193359375,
   "patch": {
@@ -28,7 +28,7 @@
         "type": "core.input",
         "name": "off",
         "x": 48.2,
-        "y": 191.2,
+        "y": 171.2,
         "jacks": {
           "off": {
             "min": 0,
@@ -42,7 +42,7 @@
         "type": "core.input",
         "name": "pitch",
         "x": 48,
-        "y": 261.2,
+        "y": 221.2,
         "jacks": {
           "pitch": {
             "min": 0,
@@ -56,13 +56,14 @@
         "type": "core.input",
         "name": "amplitude",
         "x": 48.2,
-        "y": 331.2,
+        "y": 271.2,
         "jacks": {
           "amplitude": {
             "v": 1,
             "min": 0,
             "max": 1,
-            "kickable": false
+            "kickable": false,
+            "exponential": true
           }
         }
       },
@@ -71,7 +72,7 @@
         "type": "core.input",
         "name": "pressure",
         "x": 48.2,
-        "y": 401.2,
+        "y": 321.2,
         "jacks": {
           "pressure": {
             "min": 0,
@@ -100,8 +101,8 @@
         "id": 6,
         "type": "ksyn.control.envSeg",
         "name": "envSeg",
-        "x": 327.2,
-        "y": 286.6,
+        "x": 345.2,
+        "y": 355.6,
         "jacks": {
           "looping": {
             "min": 0,
@@ -114,6 +115,7 @@
             "min": 0,
             "max": 8,
             "kickable": false,
+            "exponential": true,
             "add": false
           },
           "amplitude": {
@@ -121,10 +123,18 @@
             "min": 0,
             "max": 1,
             "kickable": false,
+            "exponential": true,
             "add": false
           }
         },
-        "envData": [0.007921791635453701, 0.395891010761261, 0.015913665294647217, 0.1322019100189209, 0.02594483271241188, 0],
+        "envData": [
+          0.007921791635453701,
+          0.395891010761261,
+          0.015913665294647217,
+          0.1322019100189209,
+          0.02594483271241188,
+          0
+        ],
         "sustainBegin": -1,
         "sustainEnd": -1,
         "releaseBegin": -1,
@@ -135,14 +145,15 @@
         "id": 7,
         "type": "ksyn.sources.redNoise",
         "name": "redNoise",
-        "x": 215.2,
-        "y": 340.8,
+        "x": 217.2,
+        "y": 376.8,
         "jacks": {
           "frequency": {
             "v": 4921.7294921875,
             "min": 40,
             "max": 8000,
             "kickable": false,
+            "exponential": true,
             "add": false
           },
           "amplitude": {
@@ -150,6 +161,7 @@
             "min": 0,
             "max": 1,
             "kickable": false,
+            "exponential": true,
             "add": false
           }
         }
@@ -166,6 +178,7 @@
             "min": 40,
             "max": 8000,
             "kickable": false,
+            "exponential": true,
             "add": false
           },
           "amplitude": {
@@ -173,6 +186,7 @@
             "min": 0,
             "max": 1,
             "kickable": false,
+            "exponential": true,
             "add": false
           },
           "width": {
@@ -224,6 +238,7 @@
             "min": 0,
             "max": 8,
             "kickable": false,
+            "exponential": true,
             "add": false
           },
           "amplitude": {
@@ -231,10 +246,22 @@
             "min": 0,
             "max": 1,
             "kickable": false,
+            "exponential": true,
             "add": false
           }
         },
-        "envData": [0.019999999552965164, 0.8999999761581421, 0.10000000149011612, 0.5, 0.12722676992416382, 0.694337010383606, 0.2897283434867859, 0.3284456729888916, 0.48094913363456726, 0],
+        "envData": [
+          0.019999999552965164,
+          0.8999999761581421,
+          0.10000000149011612,
+          0.5,
+          0.12722676992416382,
+          0.694337010383606,
+          0.2897283434867859,
+          0.3284456729888916,
+          0.48094913363456726,
+          0
+        ],
         "sustainBegin": 2,
         "sustainEnd": 4,
         "releaseBegin": -1,
@@ -259,6 +286,7 @@
             "min": 0,
             "max": 8,
             "kickable": false,
+            "exponential": true,
             "add": false
           },
           "amplitude": {
@@ -266,10 +294,18 @@
             "min": 0,
             "max": 1,
             "kickable": false,
+            "exponential": true,
             "add": false
           }
         },
-        "envData": [0.019999999552965164, 0.8999999761581421, 0.10000000149011612, 0.5, 0.5, 0],
+        "envData": [
+          0.019999999552965164,
+          0.8999999761581421,
+          0.10000000149011612,
+          0.5,
+          0.5,
+          0
+        ],
         "sustainBegin": 2,
         "sustainEnd": 2,
         "releaseBegin": -1,
@@ -318,6 +354,7 @@
             "min": 40,
             "max": 8000,
             "kickable": false,
+            "exponential": true,
             "add": false
           },
           "drive": {
@@ -332,6 +369,7 @@
             "min": 0,
             "max": 1,
             "kickable": false,
+            "exponential": true,
             "add": false
           }
         },
@@ -430,6 +468,20 @@
             "add": false
           }
         }
+      },
+      {
+        "id": 19,
+        "type": "core.input",
+        "name": "duration",
+        "x": 48.2,
+        "y": 371.2,
+        "jacks": {
+          "duration": {
+            "min": 0,
+            "max": 100,
+            "kickable": false
+          }
+        }
       }
     ],
     "connections": [
@@ -456,12 +508,6 @@
         "fromJack": "out",
         "to": 7,
         "toJack": "amplitude"
-      },
-      {
-        "from": 6,
-        "fromJack": "out",
-        "to": 5,
-        "toJack": "in"
       },
       {
         "from": 2,
@@ -576,6 +622,18 @@
         "fromJack": "out",
         "to": 18,
         "toJack": "inB"
+      },
+      {
+        "from": 6,
+        "fromJack": "out",
+        "to": 5,
+        "toJack": "in"
+      },
+      {
+        "from": 3,
+        "fromJack": "out",
+        "to": 13,
+        "toJack": "amplitude"
       }
     ]
   }
