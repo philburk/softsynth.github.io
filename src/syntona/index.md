@@ -60,7 +60,7 @@ Syntona is the result of a long evolution:
 * 1997 - Wire written in Java using JSyn. Used at 3DO to design DSP algorithms for a video game console.
 * 2000's - Wire repurposed for musical performance and sound design.
 * 2013-2025 - Syntona written in Java, new architecture
-* 2026 - Syntona rewritten in Kotlin using KSyn so it runs on the web.
+* 2026 - Syntona rewritten in Kotlin+Compose and KSyn so it runs on the web.
 
 ## Old Versions
 
