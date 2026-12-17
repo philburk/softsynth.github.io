@@ -10,8 +10,12 @@ eleventyNavigation:
 
 ## What is Syntona?
 
-Syntona is a graphical editor you can use to build and play patches using KSyn unit generators.
-Syntona patches that contain only KSyn modules can be exported as Kotlin or Java source code.
+Syntona is a flowgraph editor for music that runs on the web and on MacOS.
+It has a rich collection of modules for composing, processing MIDI,
+designing new sounds and polyphonic instruments,
+algorithmic composition,
+editing scores using staff notation, and multi-track recording.
+It uses the KSyn modular synthesis library for creating sound.
 
 ## Run Syntona
 
@@ -30,7 +34,7 @@ If you need to, you can run the [previous](previous/) version.
 
 ## Features
 
-* Free for personal use.
+* Free for personal use. [Open source.](https://github.com/philburk/syntona-kc)
 * Simple flowgraph interface.
 * Jacks have names so you can understand patches more easily.
 * Modular synthesizer provided by KSyn.
@@ -38,7 +42,7 @@ If you need to, you can run the [previous](previous/) version.
 * MIDI input and output.
 * Staff notation editor in a "score" module.
 * Timeline module for multi-track recording.
-* Support for algorithmic composition.
+* Support for algorithmic composition, scales, and sequencing blocks.
 * Advanced synthesis techniques including:
   * Chebyshev waveshaping
   * Granular synthesis and effects
