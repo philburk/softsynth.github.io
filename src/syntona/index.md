@@ -4,6 +4,11 @@ eleventyNavigation:
   key: "/syntona/index.md"
   title: "Syntona"
   order: 4
+extraHead: |
+  <meta property="og:title" content="Syntona – Dataflow Music Performance and Composition" />
+  <meta property="og:description" content="An app for web and MacOS with modules for algorithmic composition, synthesis, staff notation editing and more." />
+  <meta property="og:image" content="https://softsynth.com/images/syntona_score_envseg.png" />
+  <meta property="og:url" content="https://softsynth.com/syntona/" />
 ---
 
 # Syntona - for Music Performance and Composition
