@@ -36,14 +36,16 @@ If you need to, you can run the [previous](previous/) version.
 * Modular synthesizer provided by KSyn.
 * Polyphonic instrument design. 
 * MIDI input and output.
+* Staff notation editor in a "score" module.
 * Timeline module for multi-track recording.
 * Support for algorithmic composition.
 * Advanced synthesis techniques including:
   * Chebyshev waveshaping
   * Granular synthesis and effects
   * Tunable Karplus-Strong string model
+  * Bowed string model for violin, etc.
   
-![Syntona MIDI Patch](/images/syntona_match_note.png)
+![Syntona Score and Envelope](/images/syntona_score_envseg.png)
 
 ## Open Source
 
