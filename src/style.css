@@ -559,6 +559,57 @@ th {
     font-size: 14px;
 }
 
+/* Syntona Web App Device & Browser Notices */
+.syntona-screen-warning {
+    display: none;
+    background-color: #fffbeb;
+    border: 1px solid #f59e0b;
+    border-left: 4px solid #d97706;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    color: #78350f;
+    overflow-wrap: break-word;
+}
+
+.syntona-screen-warning strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #92400e;
+}
+
+.syntona-screen-warning p {
+    padding-left: 0;
+    margin: 0;
+    text-wrap: pretty;
+}
+
+.syntona-chrome-note {
+    display: none;
+    background-color: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-left: 4px solid var(--primary);
+    border-radius: 8px;
+    padding: 10px 14px;
+    margin: 12px 0 16px;
+    color: var(--text-main);
+    font-size: 0.95rem;
+    overflow-wrap: break-word;
+    text-wrap: pretty;
+}
+
+html.syntona-small-screen .syntona-webapp-links {
+    display: none;
+}
+
+html.syntona-small-screen .syntona-screen-warning {
+    display: block;
+}
+
+html.syntona-large-screen.syntona-non-chrome .syntona-chrome-note {
+    display: block;
+}
+
 /* Print Styles */
 @media print {
 
